@@ -1,0 +1,17 @@
+# Contains storage account keys: never commit
+ADLS_Folder_Discovery_Script.py
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Inventory exports and uploads (client data)
+*.xlsx
+*.json
+*.csv
+*.log
